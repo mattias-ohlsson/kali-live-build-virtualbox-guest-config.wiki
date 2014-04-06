@@ -1,5 +1,7 @@
 # Notes
 
+## Error VERR_FILE_NOT_FOUND
+
     root@kali:~# service virtualbox-guest-utils start
     [....] Starting VirtualBox AdditionsVBoxService: error: VbglR3Init failed with rc=VERR_FILE_NOT_FOUND
      failed!
@@ -49,3 +51,25 @@
     make[1]: *** [sub-make] Error 2
     make: *** [all] Error 2
     make: Leaving directory `/usr/src/linux-headers-3.12-kali1-amd64'
+
+### Fix: Use virtualbox from backports
+
+config/package-lists/virtualbox.list.chroot:
+
+    virtualbox-guest-x11
+
+virtualbox 4.3 from backports: 
+
+> http.kali.org/kali/dists/debian-wheezy-backports/contrib/binary-amd64/Packages
+
+    echo "deb http://http.kali.org/kali debian-wheezy-backports contrib" > config/archives/debian-wheezy-backports.list.chroot
+
+config/archives/debian-wheezy-backports.pref.chroot: 
+
+    Package: virtualbox-guest-*
+    Pin: release n=debian-wheezy-backports
+    Pin-Priority: 600
+    
+    Package: *
+    Pin: release n=debian-wheezy-backports
+    Pin-Priority: -1
