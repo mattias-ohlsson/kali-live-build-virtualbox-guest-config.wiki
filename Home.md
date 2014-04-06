@@ -1,12 +1,51 @@
-# Debian
+# Notes
 
-Packages from silent preseed install: 
+    root@kali:~# service virtualbox-guest-utils start
+    [....] Starting VirtualBox AdditionsVBoxService: error: VbglR3Init failed with rc=VERR_FILE_NOT_FOUND
+     failed!
 
-    root@debian:~# dpkg --get-selections | grep virtualbox
-    virtualbox                  install 
-    virtualbox-dkms             install 
-    virtualbox-guest-dkms       install 
-    virtualbox-guest-utils      install 
-    virtualbox-guest-x11        install 
-    virtualbox-ose-guest-x11    install 
-    virtualbox-qt               install
+    root@kali:~# /usr/sbin/VBoxService
+    VBoxService: error: VbglR3Init failed with rc=VERR_FILE_NOT_FOUND
+
+    root@kali:~# strace /usr/sbin/VBoxService 2>&1 | grep -e "ENOENT" -e "write("
+    access("/etc/ld.so.nohwcap", F_OK)      = -1 ENOENT (No such file or directory)
+    access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
+    access("/etc/ld.so.nohwcap", F_OK)      = -1 ENOENT (No such file or directory)
+    access("/etc/ld.so.nohwcap", F_OK)      = -1 ENOENT (No such file or directory)
+    access("/etc/ld.so.nohwcap", F_OK)      = -1 ENOENT (No such file or directory)
+    access("/etc/ld.so.nohwcap", F_OK)      = -1 ENOENT (No such file or directory)
+    open("/usr/lib/locale/locale-archive", O_RDONLY) = -1 ENOENT (No such file or directory)
+    open("/usr/lib/locale/en_US.UTF-8/LC_CTYPE", O_RDONLY) = -1 ENOENT (No such file or directory)
+    open("/dev/vboxguest", O_RDWR|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+    write(2, "VBoxService", 11VBoxService)             = 11
+    write(2, ": ", 2: )                       = 2
+    write(2, "error: ", 7error: )                  = 7
+    write(2, "VbglR3Init failed with rc=VERR_F"..., 45VbglR3Init failed with rc=VERR_FILE_NOT_FOUND) = 45
+    write(2, "\n", 1
+
+    root@kali:~# /usr/lib/dkms/dkms_autoinstaller start
+    [....] dkms: running auto installation service for kernel 3.12-kali1-amd64:
+    Kernel preparation unnecessary for this kernel.  Skipping...
+    
+    Building module:
+    cleaning build area....
+    make KERNELRELEASE=3.12-kali1-amd64 -C /lib/modules/3.12-kali1-amd64/build M=/var/lib/dkms/virtualbox-guest/4.1.18/build....(bad exit status: 2)
+    Error! Bad return status for module build on kernel: 3.12-kali1-amd64 (x86_64)
+    Consult /var/lib/dkms/virtualbox-guest/4.1.18/build/make.log for more information.
+    . ok
+
+    root@kali:~# cat /var/lib/dkms/virtualbox-guest/4.1.18/build/make.log
+    DKMS make.log for virtualbox-guest-4.1.18 for kernel 3.12-kali1-amd64 (x86_64)
+    lör  5 apr 2014 10:44:06 UTC
+    make: Entering directory `/usr/src/linux-headers-3.12-kali1-amd64'
+      LD      /var/lib/dkms/virtualbox-guest/4.1.18/build/built-in.o
+      LD      /var/lib/dkms/virtualbox-guest/4.1.18/build/vboxguest/built-in.o
+      CC [M]  /var/lib/dkms/virtualbox-guest/4.1.18/build/vboxguest/VBoxGuest-linux.o
+    /var/lib/dkms/virtualbox-guest/4.1.18/build/vboxguest/VBoxGuest-linux.c:206:49: error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__attribute__’ before ‘g_VBoxGuestPciId’
+    /var/lib/dkms/virtualbox-guest/4.1.18/build/vboxguest/VBoxGuest-linux.c:216:1: error: ‘__mod_pci_device_table’ aliased to undefined symbol ‘g_VBoxGuestPciId’
+    make[4]: *** [/var/lib/dkms/virtualbox-guest/4.1.18/build/vboxguest/VBoxGuest-linux.o] Error 1
+    make[3]: *** [/var/lib/dkms/virtualbox-guest/4.1.18/build/vboxguest] Error 2
+    make[2]: *** [_module_/var/lib/dkms/virtualbox-guest/4.1.18/build] Error 2
+    make[1]: *** [sub-make] Error 2
+    make: *** [all] Error 2
+    make: Leaving directory `/usr/src/linux-headers-3.12-kali1-amd64'
