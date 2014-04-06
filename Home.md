@@ -1,3 +1,9 @@
+# Git
+
+## Upstream
+
+> git://git.kali.org/live-build-config.git
+
 # Notes
 
 ## Error VERR_FILE_NOT_FOUND
