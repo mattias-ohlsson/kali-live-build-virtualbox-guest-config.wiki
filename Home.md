@@ -21,6 +21,7 @@ Kali-vm (www.offensive-security.com/kali-llnux-vmware-arm-image-download/):
 # Torrent 
 
 > mktorrent -a 'udp://tracker.publicbt.com:80' --comment="kali-linux-20140501-virtualbox-vm-se-amd64" kali-linux-20140501-virtualbox-vm-se-amd64/
+
 # Git
 
 ## Upstream
