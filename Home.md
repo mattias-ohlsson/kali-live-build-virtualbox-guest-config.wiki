@@ -1,3 +1,23 @@
+# Download
+
+
+
+# Naming
+
+Default: 
+kali-linux-DATE-virtualbox-vm-amd64.iso
+
+Keyboard layout (keyboard-layouts=se):
+kali-linux-DATE-virtualbox-vm-se-amd64.iso
+
+Kali-iso (www.kali.org/downloads/):
+kali-linux-1.0.6-amd64.iso
+
+Kali-vm (www.offensive-security.com/kali-llnux-vmware-arm-image-download/):
+kali-linux-1.0.6-vm-amd64.7z
+
+
+
 # Git
 
 ## Upstream
