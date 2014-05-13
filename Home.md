@@ -35,7 +35,9 @@ Kali-vm (www.offensive-security.com/kali-llnux-vmware-arm-image-download/):
         Eject
     fi
 
+Add noeject (auto/config):
 
+> --bootappend-live "boot=live noeject noconfig=sudo username=root hostname=kali" \
 
 # Torrent 
 
