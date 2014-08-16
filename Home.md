@@ -1,5 +1,9 @@
 # Download
 
+* kali-linux-20140816-virtualbox-vm-se-amd64
+
+* * magnet:?xt=urn:btih:a5ab8fdb2c376991659260a2141023a36c936c02&dn=kali-linux-20140816-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
+
 * kali-linux-20140513-virtualbox-vm-se-amd64
 
 * * magnet:?xt=urn:btih:0785e634908f428c33f9188323de5f03fc883da8&dn=kali-linux-20140513-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
@@ -45,7 +49,10 @@ Add noeject (auto/config):
 
 # Torrent 
 
-> mktorrent -a 'udp://tracker.publicbt.com:80' --comment="kali-linux-20140501-virtualbox-vm-se-amd64" kali-linux-20140501-virtualbox-vm-se-amd64/
+    cd kali-linux-20140816-virtualbox-vm-se-amd64
+    sha1sum *.iso > kali-linux-20140816-virtualbox-vm-se-amd64.txt.sha1sum
+
+    mktorrent -a 'udp://tracker.publicbt.com:80' --comment="kali-linux-20140501-virtualbox-vm-se-amd64" kali-linux-20140501-virtualbox-vm-se-amd64/
 
 # Git
 
