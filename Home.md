@@ -18,6 +18,8 @@ Default:
 
 > kali-linux-DATE-virtualbox-vm-amd64.iso
 
+    kali-linux-20140830-virtualbox-vm-amd64.iso
+
 Keyboard layout (keyboard-layouts=se):
 
 >kali-linux-DATE-virtualbox-vm-se-amd64.iso
