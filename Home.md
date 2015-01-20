@@ -1,5 +1,9 @@
 # Download
 
+* kali-linux-20150120-virtualbox-vm-se-amd64
+
+* * magnet:?xt=urn:btih:54bb6b4fda09f03e0154405ea218367a71e12950&dn=kali-linux-20150120-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
+
 * kali-linux-20140830-virtualbox-vm-se-amd64
 
 * * magnet:?xt=urn:btih:f43d0b8cc54098032e44920d5aea2d20d15828ed&dn=kali-linux-20140830-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
