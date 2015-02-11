@@ -56,7 +56,7 @@ Add noeject (auto/config):
 # Torrent release
 
     grep "keyboard-layouts=se" auto/config && KEYB="se-"
-    NAME="kali-linux-$(date +%Y%m%d)-virtualbox-vm-$($KEYB)amd64"
+    NAME="kali-linux-$(date +%Y%m%d)-virtualbox-vm-${KEYB}amd64"
     mkdir $NAME
     mv *.iso $NAME/$NAME.iso
     cd $NAME
