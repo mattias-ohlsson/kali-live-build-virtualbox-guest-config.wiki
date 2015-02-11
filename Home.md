@@ -53,12 +53,16 @@ Add noeject (auto/config):
 
 > --bootappend-live "boot=live noeject noconfig=sudo username=root hostname=kali" \
 
-# Torrent 
+# Torrent release
 
-    cd kali-linux-20140816-virtualbox-vm-se-amd64
-    sha1sum *.iso > kali-linux-20140816-virtualbox-vm-se-amd64.txt.sha1sum
-
-    mktorrent -a 'udp://tracker.publicbt.com:80' --comment="kali-linux-20140501-virtualbox-vm-se-amd64" kali-linux-20140501-virtualbox-vm-se-amd64/
+    grep "keyboard-layouts=se" auto/config && KEYB="se-"
+    NAME="kali-linux-$(date +%Y%m%d)-virtualbox-vm-$($KEYB)amd64"
+    mkdir $NAME
+    mv *.iso $NAME/$NAME.iso
+    cd $NAME
+    sha1sum *.iso > $NAME.txt.sha1sum
+    cd ..
+    mktorrent -a 'udp://tracker.publicbt.com:80' --comment="$NAME" $NAME/
 
 # Git
 
