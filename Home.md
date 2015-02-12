@@ -36,7 +36,7 @@ Kali-vm (www.offensive-security.com/kali-llnux-vmware-arm-image-download/):
 
 > kali-linux-1.0.6-vm-amd64.7z
 
-# No eject
+# No eject (Kali < 1.1)
 
     root@kali:~# tail /lib/live/boot-init.sh
     # Check if we need to eject the drive
