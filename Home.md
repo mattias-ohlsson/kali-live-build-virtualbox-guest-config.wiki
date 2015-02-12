@@ -1,20 +1,12 @@
 # Download
 
+* kali-linux-20150212-virtualbox-vm-amd64
+
+* * magnet:?xt=urn:btih:4b3b024f4d54c239cb1c816deaa82b5d954c14fb&dn=kali-linux-20150212-virtualbox-vm-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
+
 * kali-linux-20150120-virtualbox-vm-se-amd64
 
 * * magnet:?xt=urn:btih:54bb6b4fda09f03e0154405ea218367a71e12950&dn=kali-linux-20150120-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
-
-* kali-linux-20140830-virtualbox-vm-se-amd64
-
-* * magnet:?xt=urn:btih:f43d0b8cc54098032e44920d5aea2d20d15828ed&dn=kali-linux-20140830-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
-
-* kali-linux-20140513-virtualbox-vm-se-amd64
-
-* * magnet:?xt=urn:btih:0785e634908f428c33f9188323de5f03fc883da8&dn=kali-linux-20140513-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
-
-* kali-linux-20140501-virtualbox-vm-se-amd64
-
-* * magnet:?xt=urn:btih:8848bda36e0af63ae61417f3c142c5420178e9ff&dn=kali-linux-20140501-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
 
 # Naming
 
