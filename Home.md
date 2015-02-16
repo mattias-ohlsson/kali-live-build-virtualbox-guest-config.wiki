@@ -4,6 +4,10 @@
 
 * * magnet:?xt=urn:btih:4b3b024f4d54c239cb1c816deaa82b5d954c14fb&dn=kali-linux-20150212-virtualbox-vm-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
 
+* kali-linux-20150212-virtualbox-vm-se-amd64
+
+* * magnet:?xt=urn:btih:343810f54186c8881da432904236a4094f395c38&dn=kali-linux-20150212-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=http%3A%2F%2Ftorrent.ipredia.org%2Fannounce
+
 * kali-linux-20150120-virtualbox-vm-se-amd64
 
 * * magnet:?xt=urn:btih:54bb6b4fda09f03e0154405ea218367a71e12950&dn=kali-linux-20150120-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
