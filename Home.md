@@ -1,8 +1,6 @@
 # Download
 
-* kali-linux-20150212-virtualbox-vm-amd64
-
-* * [magnet:?xt=urn:btih:4b3b024f4d54c239cb1c816deaa82b5d954c14fb&dn=kali-linux-20150212-virtualbox-vm-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80](magnet:?xt=urn:btih:4b3b024f4d54c239cb1c816deaa82b5d954c14fb&dn=kali-linux-20150212-virtualbox-vm-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80)
+* [magnet:?xt=urn:btih:4b3b024f4d54c239cb1c816deaa82b5d954c14fb&dn=kali-linux-20150212-virtualbox-vm-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80](kali-linux-20150212-virtualbox-vm-amd64)
 
 * kali-linux-20150212-virtualbox-vm-se-amd64
 
