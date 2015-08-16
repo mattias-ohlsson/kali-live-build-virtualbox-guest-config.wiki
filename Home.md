@@ -12,11 +12,14 @@
 
 * * magnet:?xt=urn:btih:54bb6b4fda09f03e0154405ea218367a71e12950&dn=kali-linux-20150120-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
 
-# Naming (iso)
+# Torrent release
 
     KEYB=$(sed -n 's|.*keyboard-layouts=\([a-z]*\).*|\1-|p' auto/config)
     NAME="kali-linux-$(date +%Y%m%d)-virtualbox-vm-${KEYB}amd64"
-    mv *.iso $NAME.iso
+    mkdir $NAME
+    mv *.iso $NAME/$NAME.iso
+    (cd $NAME ; sha1sum *.iso > $NAME.txt.sha1sum)
+    mktorrent -a 'udp://tracker.publicbt.com:80' --comment="$NAME" $NAME/
 
 # No eject (Kali < 1.1)
 
@@ -34,15 +37,6 @@
 Add noeject (auto/config):
 
 > --bootappend-live "boot=live noeject noconfig=sudo username=root hostname=kali" \
-
-# Torrent release
-
-    KEYB=$(sed -n 's|.*keyboard-layouts=\([a-z]*\).*|\1-|p' auto/config)
-    NAME="kali-linux-$(date +%Y%m%d)-virtualbox-vm-${KEYB}amd64"
-    mkdir $NAME
-    mv *.iso $NAME/$NAME.iso
-    (cd $NAME ; sha1sum *.iso > $NAME.txt.sha1sum)
-    mktorrent -a 'udp://tracker.publicbt.com:80' --comment="$NAME" $NAME/
 
 # Git
 
