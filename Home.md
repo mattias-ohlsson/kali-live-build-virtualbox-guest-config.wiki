@@ -12,25 +12,11 @@
 
 * * magnet:?xt=urn:btih:54bb6b4fda09f03e0154405ea218367a71e12950&dn=kali-linux-20150120-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
 
-# Naming
+# Naming (iso)
 
-Default:
-
-> kali-linux-DATE-virtualbox-vm-amd64.iso
-
-    kali-linux-20140830-virtualbox-vm-amd64.iso
-
-Keyboard layout (keyboard-layouts=se):
-
->kali-linux-DATE-virtualbox-vm-se-amd64.iso
-
-Kali-iso (www.kali.org/downloads/):
-
-> kali-linux-1.0.6-amd64.iso
-
-Kali-vm (www.offensive-security.com/kali-llnux-vmware-arm-image-download/):
-
-> kali-linux-1.0.6-vm-amd64.7z
+    KEYB=$(sed -n 's|.*keyboard-layouts=\([a-z]*\).*|\1-|p' auto/config)
+    NAME="kali-linux-$(date +%Y%m%d)-virtualbox-vm-${KEYB}amd64"
+    mv *.iso $NAME.iso
 
 # No eject (Kali < 1.1)
 
