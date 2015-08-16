@@ -19,7 +19,7 @@
     mkdir $NAME
     mv *.iso $NAME/$NAME.iso
     (cd $NAME ; sha1sum *.iso > $NAME.txt.sha1sum)
-    mktorrent -a 'udp://tracker.publicbt.com:80' --comment="$NAME" $NAME/
+    mktorrent -a 'udp://tracker.openbittorrent.com:80' --comment="$NAME" $NAME/
 
 # No eject (Kali < 1.1)
 
