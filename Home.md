@@ -12,8 +12,18 @@
 
 * * magnet:?xt=urn:btih:54bb6b4fda09f03e0154405ea218367a71e12950&dn=kali-linux-20150120-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
 
-# Torrent release
+# Build
 
+http://docs.kali.org/development/live-build-a-custom-kali-iso
+
+    apt-get install -y curl git live-build cdebootstrap
+    git clone https://github.com/mattias-ohlsson/kali-live-build-virtualbox-guest-config.git
+    kali-live-build-virtualbox-guest-config
+    ./build.sh --distribution kali-rolling --verbose
+
+## Torrent release
+
+    apt-get install -y mktorrent transmission
     KEYB=$(sed -n 's|.*keyboard-layouts=\([a-z]*\).*|\1-|p' auto/config)
     NAME="kali-linux-$(date +%Y%m%d)-virtualbox-vm-${KEYB}amd64"
     mkdir $NAME
