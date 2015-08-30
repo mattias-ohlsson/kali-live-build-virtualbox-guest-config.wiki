@@ -17,7 +17,7 @@
     KEYB=$(sed -n 's|.*keyboard-layouts=\([a-z]*\).*|\1-|p' auto/config)
     NAME="kali-linux-$(date +%Y%m%d)-virtualbox-vm-${KEYB}amd64"
     mkdir $NAME
-    mv *.iso $NAME/$NAME.iso
+    mv images/*.iso $NAME/$NAME.iso
     (cd $NAME ; sha1sum *.iso > $NAME.txt.sha1sum)
     mktorrent -a 'udp://tracker.openbittorrent.com:80' --comment="$NAME" $NAME/
 
