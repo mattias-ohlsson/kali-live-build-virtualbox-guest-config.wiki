@@ -4,9 +4,9 @@
 
 * * magnet:?xt=urn:btih:d38ca470cc8a897db209bccceabc18730e0468b7&dn=kali-linux-20150830-virtualbox-vm-amd64&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80
 
-* kali-linux-20150212-virtualbox-vm-amd64
+* kali-linux-20150830-virtualbox-vm-se-amd64
 
-* * magnet:?xt=urn:btih:4b3b024f4d54c239cb1c816deaa82b5d954c14fb&dn=kali-linux-20150212-virtualbox-vm-amd64&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80
+* * magnet:?xt=urn:btih:97d274355d3ae1639f94c2969988a4fcbbdf24be&dn=kali-linux-20150830-virtualbox-vm-se-amd64&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80
 
 # Build
 
