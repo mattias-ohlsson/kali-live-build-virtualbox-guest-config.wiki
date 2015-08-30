@@ -18,7 +18,7 @@ http://docs.kali.org/development/live-build-a-custom-kali-iso
 
     apt-get install -y curl git live-build cdebootstrap
     git clone https://github.com/mattias-ohlsson/kali-live-build-virtualbox-guest-config.git
-    kali-live-build-virtualbox-guest-config
+    cd kali-live-build-virtualbox-guest-config
     ./build.sh --distribution kali-rolling --verbose
 
 ## Torrent release
